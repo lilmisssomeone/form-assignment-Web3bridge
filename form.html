@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Assignment</title>
+</head>
+<body>
+   <h1>Register</h1> 
+   <form action="">
+     <div>
+        <label for="First Name">First Name:</label>
+        <input type="text"id="First Name" placeholder="John" required>
+        <label for="Last Name">Last Name:</label>
+        <input type="text" id="First Name" placeholder="Smith" required>
+    </div>
+    <div>
+        <label name="Gender" for="Gender"></label>
+        <label for="male">Male</label>
+        <input type="radio" name="Gender" id="Male">
+        <label for="Female">Female</label>
+        <input type="radio"name="Gender" id="Female">
+        <label for="Other">Other</label>
+        <input type="radio"name="Gender" id="Other">
+    </div>
+    <div>
+        <label for="Email">Email:</label>
+        <input type="email" id="Email" placeholder="your email" required>
+        <label for="Password">Password:</label>
+        <input type="password" id="Password" placeholder="your password"required minlength="5" maxlength="10">
+    </div>
+    <div>
+        <label for="Birthday">Birthday:</label>
+        <select name="month" id="month">
+        <option value=""> Month </option>
+        <option value="January">Jan</option>
+        <option value="February">Feb</option>
+        <option value="March">March</option>
+        <option value="April">April</option>
+        <option value="May">May</option>
+        <option value="June">June</option>
+        <option value="July">July</option>
+        <option value="August">Aug</option>
+        <option value="September">Sep</option>
+        <option value="October">Oct</option>
+        <option value="ovember">Nov</option>
+         <option value="December">Dec</option>
+        </select>
+         <select name="Day" id="Day">
+        <option value=""> Day </option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        </select>
+        <select name="Year" id="Year">
+            <option value="">Year</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+        </select>
+        <!--<input type="number" name="Day" id="Day" min="1" max="31" placeholder="Day">
+        <input type="number" name="Year" id="Year" min="2000" max="2025" placeholder="Year"> -->
+    </div>
+    <div>
+        <Label for="checkbox">I agree to the terms and conditions</Label>
+        <input type="checkbox" name="checkbox" id="checkbox" required>
+    </div>
+    <input type="submit">
+   </form>
+</body>
+</html>
